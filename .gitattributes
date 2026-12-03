@@ -1,4 +1,3 @@
+*.ipynb linguist-vendored
 *.ipynb linguist-documentation
 *.ipynb linguist-detectable=false
-notebooks/*.ipynb linguist-documentation
-notebooks/*.ipynb linguist-detectable=false
